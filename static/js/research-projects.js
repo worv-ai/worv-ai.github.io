@@ -8,11 +8,23 @@
 //   url:         absolute URL — required when external is true
 //   shortTitle:  short name used in compact navigation (main page navbar)
 //   title:       full paper title used in expanded dropdowns (child-page "More Research")
-//   venue:       venue label shown as a tag in 'full' mode
+//   venue:       optional venue label shown as a tag in 'full' mode
 //   venueClass:  Bulma color class — use "is-success" for main-conference papers and
 //                "is-link" for workshop papers (matches the landing-page card convention)
 
 const RESEARCH_PROJECTS = [
+    {
+        external: true,
+        url: 'https://worv-ai.github.io/COOK-E/',
+        shortTitle: 'COOK-E',
+        title: 'COOK-E: Beyond Solo Tasks, Towards Human-Robot Collaboration in Long-Horizon Kitchen Tasks'
+    },
+    {
+        external: true,
+        url: 'https://worv-ai.github.io/collaparte/',
+        shortTitle: 'CollaParte',
+        title: 'CollaParte: Benchmarking and Improving Robot Policies under Timing Shifts of Uncontrolled Partners'
+    },
     {
         external: false,
         path: 'ponderpounce-wm/',

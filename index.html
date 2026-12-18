@@ -34,7 +34,7 @@
     <script defer src="./static/js/fontawesome.all.min.js"></script>
     <script src="./static/js/slick.min.js"></script>
     <script src="./static/js/index.js"></script>
-    <script src="./static/js/research-projects.js?v=20261030-ppwm"></script>
+    <script src="./static/js/research-projects.js?v=20261218"></script>
     <script>
         document.addEventListener('DOMContentLoaded', function () {
             renderResearchDropdown('main-research-dropdown', { prefix: './', mode: 'full' });
@@ -166,6 +166,25 @@
         .project-card-body .content {
             color: #596170;
             line-height: 1.6;
+        }
+
+        .project-links {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+        }
+
+        @media screen and (max-width: 540px) {
+            .project-links .button {
+                flex: 1 1 45%;
+                min-height: 2.75rem;
+                padding-inline: 0.35em;
+            }
+
+            /* With three links, give the project page its own row. */
+            .project-links .button:first-child:nth-last-child(3) {
+                flex-basis: 100%;
+            }
         }
 
         .careers-section {
@@ -412,12 +431,104 @@
         <div class="container home-container">
             <h2 class="title is-3 has-text-centered">Research Highlights</h2>
 
+            <!-- COOK-E -->
+            <div class="project-card">
+                <div class="columns is-vcentered is-gapless">
+                    <div class="column is-4">
+                        <a class="project-visual" href="https://worv-ai.github.io/COOK-E/" target="_blank" rel="noopener">
+                            <img src="https://worv-ai.github.io/COOK-E/media/figure1/fig-teaser.webp"
+                                alt="COOK-E kitchen tasks, human partner simulation and collaboration results"
+                                width="2400" height="1205" fetchpriority="high">
+                        </a>
+                    </div>
+                    <div class="column is-8">
+                        <div class="project-card-body">
+                            <h3 class="title is-4">
+                                <a href="https://worv-ai.github.io/COOK-E/" target="_blank" rel="noopener">COOK-E</a>
+                            </h3>
+                            <p class="subtitle is-6">Beyond Solo Tasks, Towards Human-Robot Collaboration in Long-Horizon Kitchen Tasks</p>
+                            <div class="content">
+                                <p>
+                                    COOK-E tests human-robot teams on five kitchen tasks. In simulation and real-world
+                                    trials, teams made slower progress on average than a person working alone.
+                                </p>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://worv-ai.github.io/COOK-E/" target="_blank" rel="noopener"
+                                    class="button is-small is-link is-outlined" aria-label="View project page for COOK-E">
+                                    View Project Page
+                                </a>
+                                <a href="https://arxiv.org/abs/2612.27404" target="_blank" rel="noopener"
+                                    class="button is-small is-link is-outlined" aria-label="COOK-E on arXiv">
+                                    <span class="icon"><i class="ai ai-arxiv"></i></span>
+                                    <span>arXiv</span>
+                                </a>
+                                <a href="https://github.com/worv-ai/COOK-E" target="_blank" rel="noopener"
+                                    class="button is-small is-link is-outlined" aria-label="COOK-E on GitHub">
+                                    <span class="icon"><i class="fab fa-github"></i></span>
+                                    <span>GitHub</span>
+                                </a>
+                                <a href="https://worv-ai.github.io/COOK-E/leaderboard.html" target="_blank" rel="noopener"
+                                    class="button is-small is-link is-outlined" aria-label="View COOK-E leaderboard">
+                                    <span class="icon"><i class="fas fa-trophy"></i></span>
+                                    <span>Leaderboard</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- CollaParte -->
+            <div class="project-card">
+                <div class="columns is-vcentered is-gapless">
+                    <div class="column is-4">
+                        <a class="project-visual" href="https://worv-ai.github.io/collaparte/" target="_blank" rel="noopener">
+                            <img src="https://worv-ai.github.io/collaparte/assets/teaser.png"
+                                alt="CollaParte compares two robot arms lifting a pot together with one arm lifting too early"
+                                width="2400" height="842">
+                        </a>
+                    </div>
+                    <div class="column is-8">
+                        <div class="project-card-body">
+                            <h3 class="title is-4">
+                                <a href="https://worv-ai.github.io/collaparte/" target="_blank" rel="noopener">CollaParte</a>
+                            </h3>
+                            <p class="subtitle is-6">Benchmarking and Improving Robot Policies under Timing Shifts of Uncontrolled Partners</p>
+                            <div class="content">
+                                <p>
+                                    CollaParte tests how two robot arms coordinate when one pauses or changes speed.
+                                    In real-robot trials with an 8-second pause, Fermata-hold raised the success rate
+                                    of π<sub>0.5</sub> from 22% to 50%.
+                                </p>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://worv-ai.github.io/collaparte/" target="_blank" rel="noopener"
+                                    class="button is-small is-link is-outlined" aria-label="View project page for CollaParte">
+                                    View Project Page
+                                </a>
+                                <a href="https://arxiv.org/abs/2612.17541" target="_blank" rel="noopener"
+                                    class="button is-small is-link is-outlined" aria-label="CollaParte on arXiv">
+                                    <span class="icon"><i class="ai ai-arxiv"></i></span>
+                                    <span>arXiv</span>
+                                </a>
+                                <a href="https://github.com/worv-ai/collaparte" target="_blank" rel="noopener"
+                                    class="button is-small is-link is-outlined" aria-label="CollaParte on GitHub">
+                                    <span class="icon"><i class="fab fa-github"></i></span>
+                                    <span>GitHub</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
             <!-- PonderPounce-WM -->
             <div class="project-card">
                 <div class="columns is-vcentered is-gapless">
                     <div class="column is-4">
                         <a class="project-visual" href="./ponderpounce-wm/">
-                            <img src="./ponderpounce-wm/static/images/PPWM.png" alt="PonderPounce-WM future-supervised context engine architecture" fetchpriority="high">
+                            <img src="./ponderpounce-wm/static/images/PPWM.png" alt="PonderPounce-WM future-supervised context engine architecture" loading="lazy">
                         </a>
                     </div>
                     <div class="column is-8">
@@ -439,7 +550,7 @@
                     <div class="column is-4">
                         <a class="project-visual" href="./ponderpounce/">
                             <img src="./ponderpounce/static/images/PP-Title.png"
-                                alt="PonderPounce system overview" fetchpriority="high">
+                                alt="PonderPounce system overview" loading="lazy">
                         </a>
                     </div>
                     <div class="column is-8">
