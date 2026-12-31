@@ -14,6 +14,12 @@
 
 const RESEARCH_PROJECTS = [
     {
+        external: false,
+        path: 'worv-0/',
+        shortTitle: 'WoRV-0',
+        title: 'WoRV-0: Native Robot Control with Memory and Reasoning from Simulated Demonstrations'
+    },
+    {
         external: true,
         url: 'https://worv-ai.github.io/COOK-E/',
         shortTitle: 'COOK-E',

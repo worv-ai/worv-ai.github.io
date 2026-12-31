@@ -34,7 +34,7 @@
     <script defer src="./static/js/fontawesome.all.min.js"></script>
     <script src="./static/js/slick.min.js"></script>
     <script src="./static/js/index.js"></script>
-    <script src="./static/js/research-projects.js?v=20261218"></script>
+    <script src="./static/js/research-projects.js?v=20261231"></script>
     <script>
         document.addEventListener('DOMContentLoaded', function () {
             renderResearchDropdown('main-research-dropdown', { prefix: './', mode: 'full' });
@@ -130,6 +130,10 @@
             max-height: 182px;
             object-fit: contain;
             width: 100%;
+        }
+
+        .project-visual img.worv-0-overview {
+            max-height: 200px;
         }
 
         .project-card-body {
@@ -431,6 +435,54 @@
         <div class="container home-container">
             <h2 class="title is-3 has-text-centered">Research Highlights</h2>
 
+            <!-- WoRV-0 -->
+            <div class="project-card">
+                <div class="columns is-vcentered is-gapless">
+                    <div class="column is-4">
+                        <a class="project-visual" href="./worv-0/">
+                            <img class="worv-0-overview" src="./worv-0/media/overview.webp"
+                                alt="WoRV-0 overview showing a block-matching task on a rotating tray and results on three robotics benchmarks"
+                                width="2039" height="1352" fetchpriority="high">
+                        </a>
+                    </div>
+                    <div class="column is-8">
+                        <div class="project-card-body">
+                            <h3 class="title is-4">
+                                <a href="./worv-0/">WoRV-0</a>
+                            </h3>
+                            <p class="subtitle is-6">Native Robot Control with Memory and Reasoning from Simulated Demonstrations</p>
+                            <div class="content">
+                                <p>
+                                    WoRV-0 uses past observations to write robot commands as text. Trained on 26K simulated
+                                    demonstrations, this 9B vision-language model achieved 93.1% success on RoboMME.
+                                </p>
+                            </div>
+                            <div class="project-links">
+                                <a href="./worv-0/" class="button is-small is-link is-outlined"
+                                    aria-label="View project page for WoRV-0">
+                                    View Project Page
+                                </a>
+                                <a href="https://arxiv.org/abs/2612.47164" target="_blank" rel="noopener"
+                                    class="button is-small is-link is-outlined" aria-label="WoRV-0 on arXiv">
+                                    <span class="icon"><i class="ai ai-arxiv"></i></span>
+                                    <span>arXiv</span>
+                                </a>
+                                <a href="https://github.com/worv-ai/WoRV-0" target="_blank" rel="noopener"
+                                    class="button is-small is-link is-outlined" aria-label="WoRV-0 on GitHub">
+                                    <span class="icon"><i class="fab fa-github"></i></span>
+                                    <span>GitHub</span>
+                                </a>
+                                <a href="https://huggingface.co/worv-ai/WoRV-0-9B" target="_blank" rel="noopener"
+                                    class="button is-small is-link is-outlined" aria-label="WoRV-0 9B weights on Hugging Face">
+                                    <span class="icon"><i class="fas fa-robot"></i></span>
+                                    <span>Weights</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
             <!-- COOK-E -->
             <div class="project-card">
                 <div class="columns is-vcentered is-gapless">
@@ -438,7 +490,7 @@
                         <a class="project-visual" href="https://worv-ai.github.io/COOK-E/" target="_blank" rel="noopener">
                             <img src="https://worv-ai.github.io/COOK-E/media/figure1/fig-teaser.webp"
                                 alt="COOK-E kitchen tasks, human partner simulation and collaboration results"
-                                width="2400" height="1205" fetchpriority="high">
+                                width="2400" height="1205">
                         </a>
                     </div>
                     <div class="column is-8">
@@ -486,7 +538,7 @@
                         <a class="project-visual" href="https://worv-ai.github.io/collaparte/" target="_blank" rel="noopener">
                             <img src="https://worv-ai.github.io/collaparte/assets/teaser.png"
                                 alt="CollaParte compares two robot arms lifting a pot together with one arm lifting too early"
-                                width="2400" height="842">
+                                width="2400" height="842" loading="lazy">
                         </a>
                     </div>
                     <div class="column is-8">
