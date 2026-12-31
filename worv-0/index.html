@@ -113,7 +113,6 @@ strong{font-weight:600;color:var(--redt)}
 .mix{display:flex;align-items:center;gap:clamp(16px,2.4vw,28px);margin:20px 0 22px}.mix .don{position:relative;flex:0 0 auto;width:min(44%,184px)}.mix svg{display:block;width:100%}.mix .don p{position:absolute;inset:0;margin:0;display:grid;place-content:center;text-align:center;font-size:15px;line-height:1.2;color:var(--grey)}.mix .don p b{display:block;font-weight:600;font-size:25px;line-height:1.15;color:var(--ink)}.mix ul{list-style:none;margin:0;padding:0;flex:1;min-width:0;max-width:330px;display:grid;gap:11px;font-size:16px;line-height:1.25}.mix li{display:grid;grid-template-columns:15px minmax(0,1fr) auto;gap:10px;align-items:center}.mix li i{width:15px;height:15px}.mix li b{font-weight:600;font-variant-numeric:tabular-nums}
 .st{font:700 25px/1 "WoRV Display",sans-serif;letter-spacing:0;color:var(--redt);margin-bottom:9px}.th{display:flex;gap:7px;margin:16px 0 18px}.th div{flex:1 1 0;min-width:0}.th img{display:block;width:100%;height:134px;object-fit:cover;border-radius:0 0 11px 11px;margin-bottom:8px}.th b{display:block;font-weight:600;font-size:16px;letter-spacing:-.03em;white-space:nowrap}.th small{color:var(--grey);font-size:15px}
 .mod{display:flex;align-items:center;gap:12px;margin-top:auto;font-size:16px;font-weight:600}.mod span{background:#fff;border-radius:0 0 10px 10px;padding:9px 14px 10px;white-space:nowrap}.mod .arr{width:30px;flex:none}.mod .us{background:var(--red);color:#fff}
-.rows{display:grid;gap:18px}.rows>div>div{display:grid;grid-template-columns:repeat(4,1fr);gap:5px;margin-top:8px}.rows img{width:100%;aspect-ratio:1.12;object-fit:cover}.rows img:first-child{border-radius:0 0 0 14px}.rows img:last-child{border-radius:0 0 14px 0}
 
 .hb{display:grid;gap:8px;margin-top:16px;font-size:16px;line-height:20px}.hb div{display:grid;grid-template-columns:var(--n,138px) minmax(0,1fr);gap:12px;align-items:center}.hb span{text-align:right}.hb p{display:flex;align-items:center;gap:9px;padding-right:46px;color:inherit;font-size:inherit;margin:0;max-width:none}
 .hb i{height:20px;width:var(--w);background:var(--c,var(--robot));border-radius:0 0 7px 0;flex:none}.hb .us{color:var(--redt);font-weight:600}
@@ -146,7 +145,7 @@ footer{padding:26px calc(var(--g) + var(--x)) 40px;display:flex;align-items:cent
 .gb{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:32px}
 }
 @media(max-width:620px){.page{font-size:17px}#turns button{font-size:17px;grid-template-columns:70px minmax(0,1fr);padding:11px 12px 13px}.th img{height:104px}.th b{font-size:14px;letter-spacing:-.05em}.th small{font-size:14px}.mod{font-size:15px}.mod span{padding:9px 11px 10px}
-.hb div{grid-template-columns:118px minmax(0,1fr)}.g div{font-size:12px;line-height:18px;letter-spacing:-.05em}.gb{column-gap:12px}footer{gap:12px;font-size:15px;letter-spacing:-.04em}footer a{white-space:nowrap}.rows>div>div{grid-template-columns:1fr 1fr}
+.hb div{grid-template-columns:118px minmax(0,1fr)}.g div{font-size:12px;line-height:18px;letter-spacing:-.05em}.gb{column-gap:12px}footer{gap:12px;font-size:15px;letter-spacing:-.04em}footer a{white-space:nowrap}
 .cite{padding-top:46px}header nav a:nth-child(-n+2){display:none}.quad{grid-template-columns:minmax(0,1fr);grid-auto-rows:auto}.quad .hb{gap:12px}.who{display:flex;flex-wrap:wrap;gap:3px 15px;font-size:16px}.who div{display:contents}.aff{gap:3px 14px;font-size:15px}.go{display:grid;grid-template-columns:repeat(2,max-content)}.btn{min-height:42px;padding:0 14px;font-size:16px}.quad .hb em{white-space:normal;line-height:1.2;margin-right:-52px}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}html{scroll-behavior:auto}}
 @media(min-width:621px){html{zoom:.9}}
@@ -217,7 +216,7 @@ pre{font-size:12.5px;line-height:1.55}.cite{padding-top:var(--p)}
 .hero>.wait{left:auto;top:auto;transform:none;right:max(16px,var(--R) - 20px);bottom:max(16px,var(--R) - 20px)}
 .clip .wait{left:12px;top:0;transform:none;gap:7px;padding:7px 11px 8px 9px;font-size:15px}.clip .wait::before{width:14px;height:14px;border-width:2.5px}
 .film>svg{transition:opacity .2s}.film.busy>svg{opacity:0;transition-delay:.25s}#talk:has(.film.busy) dt{opacity:.35}
-.obs div,.rows img{background-color:var(--face)}.obs u,.obs span{opacity:0;transition:opacity .25s}.obs .ok u,.obs .ok span{opacity:1}
+.obs div{background-color:var(--face)}.obs u,.obs span{opacity:0;transition:opacity .25s}.obs .ok u,.obs .ok span{opacity:1}
 .film.busy,.clip .busy,.obs div:not(.ok){background-image:linear-gradient(100deg,transparent 35%,rgba(255,255,255,.65) 50%,transparent 65%);background-size:220% 100%;animation:sheen 1.5s linear infinite}@keyframes sheen{from{background-position:160% 0}to{background-position:-60% 0}}
 @media(prefers-reduced-motion:reduce){.film.busy,.clip .busy,.obs div:not(.ok),.busy>.wait::before{animation:none}}
 @media(max-width:620px){.hero>.wait{bottom:42px}}
@@ -244,6 +243,9 @@ pre{font-size:12.5px;line-height:1.55}.cite{padding-top:var(--p)}
 /* the step band stands in the middle of its panel, below the 2px line at the top */
 @media(min-width:861px){#talk .strip{padding-top:calc(var(--p) + 2px)}}
 @media(max-width:380px){#beats{gap:4px}#beats .chip{padding-left:.5em;padding-right:.5em}}
+.batching{display:grid;grid-template-columns:51fr 48fr;gap:16px 1%}
+.batching img{display:block;width:100%;height:auto}
+@media(max-width:760px){.batching{grid-template-columns:1fr;gap:18px}}
 </style></head><body>
 <header><img src="media/logo_maum_ai.webp" alt="maum.ai" width="98" height="20"><img src="media/logo_worv.svg" alt="WoRV" width="73" height="27"><nav aria-label="Sections"><a href="#model">Model</a><a href="#training">Training</a><a href="#results">Results</a><a href="#citation">Citation</a></nav></header>
 <main>
@@ -290,13 +292,19 @@ pre{font-size:12.5px;line-height:1.55}.cite{padding-top:var(--p)}
 <div class="strip"><div class="calls" id="kc"></div><div class="band" id="kb" role="group" aria-label="Steps"></div></div></figure></section>
 
 <section id="training"><h2>Training</h2>
-<p><span class="w0">WoRV-0</span> is trained in two supervised stages. The first builds embodied reasoning on images and video. The second trains all three robot domains together and keeps a share of the reasoning examples. Joint training takes 401 H200 GPU-hours.</p>
+<p><span class="w0">WoRV-0</span> is trained in two supervised stages. The first builds embodied reasoning on images and video. For the second, our data engine records what simulated experts observe, remember and decide as they act. We train on these demonstrations from LIBERO, RoboMME and Mind2Act World alongside reasoning examples for 401 H200 GPU-hours.</p>
 <figure class="fig"><div class="stages"><div class="panel"><b class="st">Stage 1</b><h4>Embodied reasoning</h4><div class="mix" id="mix1"></div><div class="mod"><span>Qwen3.5-9B</span><i class="arr"></i><span>WoRV-0-Base</span></div></div><i class="arr"></i>
 <div class="panel"><b class="st">Stage 2</b><h4>Joint robot training</h4><div class="mix" id="mix2"></div><div class="mod"><span>WoRV-0-Base</span><i class="arr"></i><span class="us">WoRV-0</span></div></div></div></figure>
 <figure class="fig"><div class="panel"><h4>Average accuracy on eight embodied reasoning benchmarks (%)</h4><div class="hb" id="er"></div></div></figure>
-<h3>Simulated demonstrations</h3>
-<p>The robot data comes from reactive experts that solve 84 tasks in simulation. Our data engine records their memory, reasoning and motion at every decision, and resamples object layouts without manual annotation.</p>
-<figure class="fig rows" id="layouts"></figure></section>
+<h3>Training on long episodes</h3>
+<p>In the Mind2Act sequence below, the robot responds 31 times. Only <strong>403 of 113,354 tokens</strong> contribute to the loss, yet the model must process the entire sequence.</p>
+<p>We vary the batch size to keep each update close to <strong>46K supervised tokens</strong>. To balance computation, we group sequences of similar length and distribute them across four groups of eight GPUs by total token count.</p>
+<figure class="fig batching">
+<img loading="lazy" src="media/batching-a.webp" alt="Mind2Act sequences average 142.3K tokens, of which 5.93K are supervised.">
+<img loading="lazy" src="media/batching-b.webp" alt="Sequence G has 31 responses of 13 tokens each.">
+<img loading="lazy" src="media/batching-c.webp" alt="Eight sequences from one length bucket supply 45,919 supervised tokens.">
+<img loading="lazy" src="media/batching-d.webp" alt="Groups process A and H, B and G, C and F, and D and E, totaling 262K to 273K tokens per group.">
+</figure></section>
 
 <section id="results"><h2>Results</h2>
 <h3>Memory</h3>
@@ -437,7 +445,8 @@ const face=()=>{$('khold').classList.toggle('off',off);$('khold').setAttribute('
 if(still){ph=1;c=99;v.currentTime=DV-.02}show();busy(v,v.parentNode);near(v,x=>{load(x);gh.forEach(g=>g.setAttribute('href',g.dataset.h))});seen($('keypose'),x=>{if(x===vis)return;vis=x;run()},.35);wake(v,()=>vis&&!off&&plays());
 }
 
-$('layouts').innerHTML=`<div><div>${[8,9,10,11].map(i=>`<img loading="lazy" decoding="async" src="media/layout-${String(i).padStart(2,'0')}.webp" alt="">`).join('')}</div></div>`;
+
+
 
 { // charts: numbers from the tables of the report
 const hb=(r,m,n,w=v=>100*v/m)=>r.map(([t,v,c,e])=>`<div${c===U?' class="us"':''} style="${n?`--n:${n};`:''}"><span>${t}</span><p><i style="--w:${w(v)}%;--c:${c||V}"></i>${v}${e?`<em>${e}</em>`:''}</p></div>`).join('');
